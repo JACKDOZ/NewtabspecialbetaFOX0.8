@@ -1,0 +1,83 @@
+{
+  "settings_title": {
+    "message": "Personnalisation"
+  },
+  "settings_close": {
+    "message": "×"
+  },
+  "section_elements": {
+    "message": "Éléments"
+  },
+  "setting_clock": {
+    "message": "Horloge"
+  },
+  "setting_date": {
+    "message": "Date"
+  },
+  "setting_search": {
+    "message": "Recherche"
+  },
+  "setting_quick_links": {
+    "message": "Liens rapides"
+  },
+  "section_background": {
+    "message": "Arrière-plan"
+  },
+  "setting_animated_background": {
+    "message": "Animé"
+  },
+  "setting_overlay_opacity": {
+    "message": "Opacité"
+  },
+  "button_change_background": {
+    "message": "Changer l'arrière-plan"
+  },
+  "button_reset_background": {
+    "message": "Réinitialiser l'arrière-plan"
+  },
+  "search_placeholder": {
+    "message": "Rechercher ou taper une URL..."
+  },
+  "language_selector_label": {
+    "message": "Langue"
+  },
+  "modal_edit_link_title": {
+    "message": "Modifier le lien rapide"
+  },
+  "modal_close": {
+    "message": "Fermer"
+  },
+  "modal_label_name": {
+    "message": "Nom"
+  },
+  "modal_label_url": {
+    "message": "URL"
+  },
+  "modal_button_cancel": {
+    "message": "Annuler"
+  },
+  "modal_button_save": {
+    "message": "Enregistrer"
+  },
+  "button_edit_link": {
+    "message": "Modifier le lien"
+  },
+  "default_link_google": {
+    "message": "Google"
+  },
+  "default_link_youtube": {
+    "message": "YouTube"
+  },
+  "default_link_github": {
+    "message": "GitHub"
+  },
+  "default_link_reddit": {
+    "message": "Reddit"
+  },
+  "default_link_notion": {
+    "message": "Notion"
+  },
+  "default_link_discord": {
+    "message": "Discord"
+  }
+}

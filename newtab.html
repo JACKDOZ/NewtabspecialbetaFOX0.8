@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Tab</title>
+  <link rel="stylesheet" href="styles/base.css">
+</head>
+<body>
+  <!-- Modal de bloqueo beta - Juan Valenzuela Beta v0.9 -->
+  <div id="beta-lock-modal" class="beta-lock-modal" style="display:none;">
+    <div class="beta-lock-content">
+      <div class="beta-logo">🔒</div>
+      <h2>Beta Access Required</h2>
+      <p>Ingresa tus credenciales para desbloquear esta experiencia exclusiva:</p>
+      
+      <div class="beta-input-group">
+        <label for="beta-email-input">Email</label>
+        <input type="email" id="beta-email-input" placeholder="tu@email.com" autocomplete="email">
+      </div>
+      
+      <div class="beta-input-group">
+        <label for="beta-code-input">Código de Acceso</label>
+        <input type="text" id="beta-code-input" placeholder="JVBETA-XXXXX" maxlength="13" autocomplete="off">
+      </div>
+      
+      <button id="beta-submit">Desbloquear Experiencia</button>
+      <p id="beta-error" class="beta-error"></p>
+      <p class="beta-footer">© 2026 Juan Valenzuela - Beta v0.9</p>
+    </div>
+  </div>
+  
+  <div id="app">
+    <video id="background-video" muted autoplay loop playsinline></video>
+    <div id="background-image"></div>
+    <div class="overlay"></div>
+    
+    <div id="clock">00:00</div>
+    <div id="date"></div>
+    
+    <div id="search-box">
+      <input type="text" id="search-input" placeholder="Buscar o escribir URL...">
+    </div>
+    
+    <!-- Mensaje informativo sobre fondo azul -->
+    <div id="info-message" class="info-message">
+      <div class="info-content">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="16" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12.01" y2="8"></line>
+        </svg>
+        <span>Selecciona tu video de fondo personalizado</span>
+        <button id="info-message-button" class="info-button">⚙️ Abrir configuración</button>
+      </div>
+    </div>
+    
+    <div id="quick-links" class="quick-links"></div>
+    
+    <button id="settings-button" class="settings-button" aria-label="Abrir configuración">⚙️</button>
+    
+    <div id="settings-panel" class="settings-menu" aria-hidden="true">
+      <div class="settings-header">
+        <h3 id="settings-title">Personalización</h3>
+        <button id="settings-close" class="close-btn" aria-label="Cerrar">x</button>
+      </div>
+      
+      <div class="settings-content">
+        <div class="settings-section">
+          <h4 id="section-language">Idioma</h4>
+          <div class="setting-item">
+            <span>Idioma / Language</span>
+            <select id="language-selector" class="language-select">
+              <option value="es">Español</option>
+              <option value="en">English</option>
+              <option value="fr">Français</option>
+              <option value="ja">日本語</option>
+              <option value="zh">中文</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="settings-section">
+          <h4 id="section-elements">Elementos</h4>
+          <div class="setting-item">
+            <span id="setting-clock-label">Reloj</span>
+            <label class="switch">
+              <input type="checkbox" data-setting="showClock" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-item">
+            <span id="setting-date-label">Fecha</span>
+            <label class="switch">
+              <input type="checkbox" data-setting="showDate" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-item">
+            <span id="setting-search-label">Buscador</span>
+            <label class="switch">
+              <input type="checkbox" data-setting="showSearch" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-item">
+            <span id="setting-quick-links-label">Enlaces rápidos</span>
+            <label class="switch">
+              <input type="checkbox" data-setting="showQuickLinks" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        
+        <div class="settings-section">
+          <h4 id="section-background">Fondo</h4>
+          <div class="setting-item">
+            <span id="setting-overlay-opacity-label">Opacidad</span>
+            <input type="range" id="overlay-range" min="0" max="100" value="0">
+          </div>
+          <div class="setting-item">
+            <button id="change-background" class="btn-secondary">
+              <span id="button-change-background">Cambiar fondo</span>
+            </button>
+            <input type="file" id="background-input" accept="image/*,video/*" hidden>
+          </div>
+          <div class="setting-item">
+            <button id="reset-background" class="btn-secondary">
+              <span id="button-reset-background">Restablecer fondo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="settings-footer">
+        <small>v1.0.0</small>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Marca de agua oculta - Juan Valenzuela -->
+  <span id="jv-watermark" style="display:none;">Juan Valenzuela - Beta v0.9 Protected</span>
+  
+  <script src="scripts/app.js"></script>
+</body>
+</html>

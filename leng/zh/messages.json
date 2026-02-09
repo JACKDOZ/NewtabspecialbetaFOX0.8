@@ -1,0 +1,83 @@
+{
+  "settings_title": {
+    "message": "自定义"
+  },
+  "settings_close": {
+    "message": "×"
+  },
+  "section_elements": {
+    "message": "元素"
+  },
+  "setting_clock": {
+    "message": "时钟"
+  },
+  "setting_date": {
+    "message": "日期"
+  },
+  "setting_search": {
+    "message": "搜索"
+  },
+  "setting_quick_links": {
+    "message": "快速链接"
+  },
+  "section_background": {
+    "message": "背景"
+  },
+  "setting_animated_background": {
+    "message": "动画"
+  },
+  "setting_overlay_opacity": {
+    "message": "不透明度"
+  },
+  "button_change_background": {
+    "message": "更改背景"
+  },
+  "button_reset_background": {
+    "message": "重置背景"
+  },
+  "search_placeholder": {
+    "message": "搜索或输入URL..."
+  },
+  "language_selector_label": {
+    "message": "语言"
+  },
+  "modal_edit_link_title": {
+    "message": "编辑快速链接"
+  },
+  "modal_close": {
+    "message": "关闭"
+  },
+  "modal_label_name": {
+    "message": "名称"
+  },
+  "modal_label_url": {
+    "message": "URL"
+  },
+  "modal_button_cancel": {
+    "message": "取消"
+  },
+  "modal_button_save": {
+    "message": "保存"
+  },
+  "button_edit_link": {
+    "message": "编辑链接"
+  },
+  "default_link_google": {
+    "message": "Google"
+  },
+  "default_link_youtube": {
+    "message": "YouTube"
+  },
+  "default_link_github": {
+    "message": "GitHub"
+  },
+  "default_link_reddit": {
+    "message": "Reddit"
+  },
+  "default_link_notion": {
+    "message": "Notion"
+  },
+  "default_link_discord": {
+    "message": "Discord"
+  }
+}
